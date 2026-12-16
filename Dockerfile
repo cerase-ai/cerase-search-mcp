@@ -8,7 +8,7 @@
 #
 # FastMCP stdio server bridged to HTTP/SSE by mcp-proxy — same shape as
 # cerase-memory / cerase-deck-renderer.
-FROM python:3.13.9-slim@sha256:326df678c20c78d465db501563f3492d17c42a4afe33a1f2bf5406a1d56b0e86 AS runtime
+FROM mirror.gcr.io/library/python:3.13.9-slim@sha256:326df678c20c78d465db501563f3492d17c42a4afe33a1f2bf5406a1d56b0e86 AS runtime
 
 # The digest-pinned base lags Debian's security feed, so this stage applies the
 # published security upgrades before installing anything. The publish job's
